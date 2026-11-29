@@ -42,7 +42,7 @@ const items = sortedNews();
               <div class="news-body">
                 <p class="news-date">{formatNewsDate(item.date)}</p>
                 <h3 class="news-title">{item.title}</h3>
-                <p class="news-text">{item.text}</p>
+                <div class="news-text" set:html={item.text}></div>
               </div>
             </li>
           ))}
