@@ -11,7 +11,7 @@ export const news: NewsItem[] = [
     date: '2026-11-29',
     title: 'Vaduzer Weihnachtsmarkt',
     text: 'Wir singen am Vaduzer Weihnachtsmarkt am Sonntag, 13. Dezember um 14:30 Uhr Gospel und ein Weihnachtslied. Unser Auftritt soll Freude bereiten und interessierte Sänger motivieren, bei uns am Projekt im Frühling 2027 mitzusingen. <br /><br /><a href="https://www.erlebevaduz.li/veranstaltungen/winter/weihnachtsmarkt/">https://www.erlebevaduz.li/veranstaltungen/winter/weihnachtsmarkt/</a>',
-    image: '/images/news/weihnachtsmarkt1.png',
+    image: '/images/news/weihnachtsmarkt2.png',
     imageAlt: 'Weihnachtsmarkt Vaduz'
   },
   {
