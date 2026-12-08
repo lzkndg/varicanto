@@ -7,12 +7,6 @@ export interface Event {
 
 export const upcomingEvents: Event[] = [
   {
-    date: "Sonntag, 13. Dezember 2026",
-    time: "14:30",
-    title: "Vaduzer Weihnachtsmarkt",
-    place: "Peter-Kaiser-Platz, Vaduz"
-  },
-  {
     date: "Samstag, 17. April 2027",
     time: "14:30 Uhr",
     title: "Auftritt im LAK",
